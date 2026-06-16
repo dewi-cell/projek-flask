@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h2>Profil Program Studi</h2><p>Program Studi Ilmu Komputer menghasilkan lulusan yang kompeten.</p><h3>Visi</h3><p>{{ visi }}</p><h3>Misi</h3><ul>{% for item in misi %}<li>{{ item }}</li>{% endfor %}</ul>{% endblock %}

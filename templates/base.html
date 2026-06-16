@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Profil Program Studi</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+<h1>Website Profil Program Studi</h1>
+<nav>
+<a href="/">Home</a>
+<a href="/profil">Profil Prodi</a>
+<a href="/dosen">Dosen</a>
+<a href="/mahasiswa">Mahasiswa</a>
+</nav>
+</header>
+<div class="container">
+{% block content %}{% endblock %}
+</div>
+</body>
+</html>

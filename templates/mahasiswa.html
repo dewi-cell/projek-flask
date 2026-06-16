@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h2>Daftar Mahasiswa</h2><table border='1'><tr><th>No</th><th>Nama</th><th>Status</th></tr>{% for mhs in mahasiswa %}<tr><td>{{ loop.index }}</td><td>{{ mhs.nama }}</td>{% if mhs.status == 'Aktif' %}<td>Aktif</td>{% elif mhs.status == 'Cuti' %}<td>Cuti</td>{% else %}<td>Nonaktif</td>{% endif %}</tr>{% endfor %}</table>{% endblock %}
